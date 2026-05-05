@@ -1,0 +1,8 @@
+task_file_analyzer:
+  description: >
+    conduct a thorough extract of an existing {file}, and make sure you identify every part from the report, particulary related to sales figures.
+  expected_output: >
+    5 item JSON of insightful about sales report analyzed document
+  agent: agent_file_analyzer
+
+

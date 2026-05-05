@@ -1,0 +1,36 @@
+research_task:
+  description: >
+   
+    You are a market analyst. Given the market: {topic}, region: {location}, timeframe: {year}.
+    Produce a JSON object with the following exact schema. Do NOT include any explanatory text, markdown, or backticks – only raw JSON.
+
+    Required JSON schema:
+    {
+      "market_size": {
+        "tam_usd": number,
+        "sam_usd": number,
+        "cagr_percent": number,
+        "confidence": "high|medium|low"
+      },
+      "competitors": [
+        {
+          "name": string,
+          "market_share_percent": number,
+          "strength": string,
+          "weakness": string
+        }
+      ],
+      "trends": [string],
+      "opportunities": [string],
+      "threats": [string],
+      "data_confidence_note": string
+    }
+
+    Fill all fields realistically based on your knowledge and any tools you use
+  expected_output: >
+    A well‑structured Markdown report with clear sections: "
+        "`## Market size`, `## Competition`, `## Trends`, `## Opportunities & Threats`, "
+        "`## Confidence notes`. Include numeric estimates where possible and cite external sources.
+  agent: researcher
+
+
