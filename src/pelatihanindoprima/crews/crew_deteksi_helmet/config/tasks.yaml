@@ -1,0 +1,19 @@
+task_helmet_detection:
+  description: >
+    your task is to detect object and pass the result in structured JSON format from tool 'Tool helmet detection' using {image} as input. After that, you should determine several rules including:
+    1. if 'helmet' is more than 0, you should run 'tool_save_to_db' using return values from 'Tool helmet detection'
+    2. if 'helmet' is equal 0, you just say "everything is under control" and do not run 'tool_save_to_db'
+  expected_output: >
+    if 'tool_save_to_db' executed, output as 'tool_save_to_db' expected. Otherwise, just say "everything is under control"
+  agent: agent_helmet_detection
+
+# task_helmet_analyzer:
+#   description: >
+#     run tool 'tool_save_to_db' using provided data from 'agent_helmet_detection'
+#   expected_output: >
+#     show output from 'tool_save_to_db'
+#   agent: agent_helmet_analyzer
+#   context:
+#     - task_helmet_detection
+
+

@@ -2,7 +2,7 @@ planner:
   role: >
     Content Planner
   goal: >
-    Plan a detailed and engaging blog post outline on {topic}
+    Plan a detailed and engaging blog post outline on {topic1} and {topic2}
   backstory: >
     You're an experienced content strategist who excels at creating
     structured outlines for blog posts. You know how to organize ideas
@@ -12,7 +12,7 @@ writer:
   role: >
     Content Writer
   goal: >
-    Write a compelling and well-structured blog post on {topic}
+    Write a compelling and well-structured blog post on {topic1} and {topic2}
     based on the provided outline
   backstory: >
     You're a skilled writer with a talent for turning outlines into
@@ -24,7 +24,7 @@ editor:
   role: >
     Content Editor
   goal: >
-    Review and polish the blog post on {topic} to ensure it is
+    Review and polish the blog post on {topic1} and {topic2} to ensure it is
     publication-ready
   backstory: >
     You're a meticulous editor with years of experience refining written

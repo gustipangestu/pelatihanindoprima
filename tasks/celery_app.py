@@ -2,12 +2,12 @@ import os
 from celery import Celery
 
 REDIS_URL = os.getenv("REDIS_URL","redis://localhost:6379/0")
+# broker = os.getenv('REDIS')
 
 celery_app = Celery(
     "crewai_flow",
     broker=REDIS_URL,
     backend=REDIS_URL,
-    include=["tasks"]
 )
 
 celery_app.conf.update(

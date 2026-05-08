@@ -1,6 +1,6 @@
 planning_task:
   description: >
-    Create a detailed outline for a blog post about {topic}.
+    Create a detailed outline for a blog post about {topic1} and {topic2}.
 
     The outline should include:
     - A compelling title
@@ -17,7 +17,7 @@ planning_task:
 
 writing_task:
   description: >
-    Using the outline provided, write a full blog post about {topic}.
+    Using the outline provided, write a full blog post about {topic1} and {topic2}.
 
     Requirements:
     - Follow the outline structure closely
@@ -33,7 +33,7 @@ writing_task:
 
 editing_task:
   description: >
-    Review and edit the blog post about {topic}.
+    Review and edit the blog post about {topic1} and {topic2}
 
     Focus on:
     - Fixing any grammar or spelling errors
